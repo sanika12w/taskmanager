@@ -74,7 +74,7 @@ const styles = {
     maxWidth: "500px",
     margin: "40px auto",
     padding: "25px",
-    background: "#eff9f9fe",
+    background: "#f8f9f9fe",
     borderRadius: "12px",
     boxShadow: "0 8px 20px rgba(0,0,0,0.1)"
   },
@@ -86,7 +86,7 @@ const styles = {
     padding: "10px",
     marginBottom: "15px",
     borderRadius: "8px",
-    background: "#eff9f9fe",
+    background: "#f8f9f9fe",
     border: "1px solid #ccc"
   },
   textarea: {
@@ -94,7 +94,7 @@ const styles = {
     padding: "10px",
     marginBottom: "15px",
     borderRadius: "8px",
-    background: "#eff9f9fe",
+    background: "#f8f9f9fe",
     border: "1px solid #ccc"
   },
   button: {
