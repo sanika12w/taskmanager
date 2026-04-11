@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
-
+import BASE_URL from "../api";
 function TaskCard({ task, refreshTasks }) {
   const navigate = useNavigate();
 
@@ -13,7 +13,7 @@ function TaskCard({ task, refreshTasks }) {
 
   // DELETE
   const deleteTask = async () => {
-    await fetch(`http://localhost:5007/tasks/${task._id}`, {
+    await fetch(`${BASE_URL}/tasks/${task._id}`, {
       method: "DELETE"
     });
     refreshTasks();
@@ -21,7 +21,7 @@ function TaskCard({ task, refreshTasks }) {
 
   // UPDATE
   const updateTask = async () => {
-    await fetch(`http://localhost:5007/tasks/${task._id}`, {
+    await fetch(`${BASE_URL}/tasks/${task._id}`, {
       method: "PATCH",
       headers: {
         "Content-Type": "application/json"
@@ -39,7 +39,7 @@ function TaskCard({ task, refreshTasks }) {
 
   //  COMPLETE
   const toggleComplete = async () => {
-    await fetch(`http://localhost:5007/tasks/${task._id}`, {
+    await fetch(`${BASE_URL}/tasks/${task._id}`, {
       method: "PATCH",
       headers: {
         "Content-Type": "application/json"

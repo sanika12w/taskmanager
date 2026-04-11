@@ -1,5 +1,5 @@
 import { useState } from "react";
-
+import BASE_URL from "../api";
 function CreateTaskForm({ onSuccess }) {
   const [title, setTitle] = useState("");
   const [description, setDescription] = useState("");
@@ -9,7 +9,7 @@ function CreateTaskForm({ onSuccess }) {
     e.preventDefault();
 
     try {
-      const res = await fetch("http://localhost:5007/tasks", {
+      const res = await fetch(`${BASE_URL}/tasks`, {
         method: "POST",
         headers: {
           "Content-Type": "application/json"

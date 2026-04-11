@@ -1,5 +1,5 @@
 import { useNavigate } from "react-router-dom";
-
+// import BASE_URL from "../api";
 function Navbar() {
   const navigate = useNavigate();
 

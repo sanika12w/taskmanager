@@ -1,13 +1,13 @@
 import { useParams } from "react-router-dom";
 import { useEffect, useState } from "react";
-
+import BASE_URL from "../api";
 function TaskDetail() {
   const { id } = useParams();
 
   const [task, setTask] = useState(null);
 
   useEffect(() => {
-    fetch(`http://localhost:5007/tasks/${id}`)
+    fetch(`${BASE_URL}/tasks/${id}`)
       .then((res) => res.json())
       .then((data) => setTask(data));
   }, [id]);

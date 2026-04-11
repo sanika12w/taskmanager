@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import TaskCard from "../components/TaskCard";
-
+import BASE_URL from "../api";
 function TaskList() {
   const [tasks, setTasks] = useState([]);
   const [filter, setFilter] = useState("all");
@@ -9,7 +9,7 @@ function TaskList() {
   const navigate = useNavigate();
 
   const fetchTasks = async () => {
-    const res = await fetch("http://localhost:5007/tasks");
+    const res = await fetch(`${BASE_URL}/tasks`);
     const data = await res.json();
     setTasks(data);
   };
